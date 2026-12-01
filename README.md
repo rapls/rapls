@@ -2,11 +2,11 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [WordPressプラグインの作者が、サーバーを持たないiPhoneのカレンダーアプリ「Tsukihi」を作ってApp Storeに出すまで](https://raplsworks.com/tsukihi-calendar-app-development/) (Tue Dec 01 2026 8:01 AM)
 - [Safariでボタンを連打するとズームしてしまう。viewportでは止まらず、CSSのtouch-action 1行で直した](https://raplsworks.com/safari-disable-double-tap-zoom-css-javascript/) (Mon Nov 30 2026 10:00 PM)
 - [PSP は2026年のネットにつながるのか。阿部寛さんのHPのように、HTML 3.2 で表示テスト用のサイトを作りました](https://raplsworks.com/html32-retro-device-test-site/) (Sun Nov 29 2026 11:31 PM)
 - [のアカウントが乗っ取られたら、何が止めてくれるのか｜WP connectのプラグイン6本のバックドア（CVE-2026-135202）を、プラグイン作者として読む](https://raplsworks.com/wp-connect-backdoor-plugin-author/) (Fri Nov 27 2026 3:57 AM)
-- [Finderの「圧縮」で作ったプラグインのZIPに、__MACOSXが入っていた。今は右クリック1回で、余計なもののないZIPを作っています](https://raplsworks.com/mac-zip-hidden-files-clean/) (Thu Nov 26 2026 10:00 PM)
-- [Upload2Shell（CVE-2026-125396）でXserverのPDF変換が止まった1日と、gs –versionが9.27のままだった理由](https://raplsworks.com/upload2shell-cve-2026-125396-xserver/) (Wed Nov 25 2026 2:09 AM)<!-- BLOG-POST-LIST:END -->
+- [Finderの「圧縮」で作ったプラグインのZIPに、__MACOSXが入っていた。今は右クリック1回で、余計なもののないZIPを作っています](https://raplsworks.com/mac-zip-hidden-files-clean/) (Thu Nov 26 2026 10:00 PM)<!-- BLOG-POST-LIST:END -->
 <!--
 **rapls/rapls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
