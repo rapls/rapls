@@ -2,11 +2,11 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [If My Account Were Hijacked, What Would Stop It? Reading the WP connect](https://raplsworks.com/wp-connect-backdoor-plugin-author-en/) (Fri Dec 04 2026 10:00 PM)
 - [Apple Watch Not Showing Up in Xcode? After 20 Hours, the Culprit Wasn’t My Mac or My Network. It Was the iPhone Next to It.](https://raplsworks.com/apple-watch-not-showing-up-in-xcode-after-20-hours-the-culprit-wasnt-my-mac-or-my-network-it-was-the-iphone-next-to-it/) (Fri Dec 04 2026 3:29 AM)
 - [App Storeマーケティングツールでバッジを作って貼ったら、ガイドラインに合っていないところが4つ見つかった](https://raplsworks.com/app-store-marketing-tools-badge/) (Thu Dec 03 2026 10:00 PM)
 - [WordPressプラグインの作者が、サーバーを持たないiPhoneのカレンダーアプリ「Tsukihi」を作ってApp Storeに出すまで](https://raplsworks.com/tsukihi-calendar-app-development/) (Tue Dec 01 2026 8:01 AM)
-- [Safariでボタンを連打するとズームしてしまう。viewportでは止まらず、CSSのtouch-action 1行で直した](https://raplsworks.com/safari-disable-double-tap-zoom-css-javascript/) (Mon Nov 30 2026 10:00 PM)
-- [PSP は2026年のネットにつながるのか。阿部寛さんのHPのように、HTML 3.2 で表示テスト用のサイトを作りました](https://raplsworks.com/html32-retro-device-test-site/) (Sun Nov 29 2026 11:31 PM)<!-- BLOG-POST-LIST:END -->
+- [Safariでボタンを連打するとズームしてしまう。viewportでは止まらず、CSSのtouch-action 1行で直した](https://raplsworks.com/safari-disable-double-tap-zoom-css-javascript/) (Mon Nov 30 2026 10:00 PM)<!-- BLOG-POST-LIST:END -->
 <!--
 **rapls/rapls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
