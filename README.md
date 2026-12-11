@@ -2,11 +2,11 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [自分のWordPressを守っている仕組みを数えたら、4枚重なっていた｜不正侵入・マルウェア・情報流出を防ぐ連作 第0回](https://raplsworks.com/wordpress-security-series-0-map/) (Thu Dec 10 2026 10:00 PM)
 - [The Story Was That a Drunk Wrote It: How the Entombed Mystery Got Corrected](https://raplsworks.com/entombed-legend-and-correction-en/) (Mon Dec 07 2026 10:00 PM)
 - [A 32-Byte Table Nobody Could Explain for 40 Years: Maze Generation on the Atari 2600](https://raplsworks.com/entombed-32byte-maze-mystery-en/) (Sun Dec 06 2026 10:00 PM)
 - [Porting a 32-Byte Table to JavaScript: Running the Entombed Maze in a Browser](https://raplsworks.com/entombed-algorithm-javascript-implementation-en/) (Sat Dec 05 2026 10:00 PM)
-- [If My Account Were Hijacked, What Would Stop It? Reading the WP connect](https://raplsworks.com/wp-connect-backdoor-plugin-author-en/) (Fri Dec 04 2026 10:00 PM)
-- [Apple Watch Not Showing Up in Xcode? After 20 Hours, the Culprit Wasn’t My Mac or My Network. It Was the iPhone Next to It.](https://raplsworks.com/apple-watch-not-showing-up-in-xcode-after-20-hours-the-culprit-wasnt-my-mac-or-my-network-it-was-the-iphone-next-to-it/) (Fri Dec 04 2026 3:29 AM)<!-- BLOG-POST-LIST:END -->
+- [If My Account Were Hijacked, What Would Stop It? Reading the WP connect](https://raplsworks.com/wp-connect-backdoor-plugin-author-en/) (Fri Dec 04 2026 10:00 PM)<!-- BLOG-POST-LIST:END -->
 <!--
 **rapls/rapls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
