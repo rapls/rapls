@@ -2,11 +2,11 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [パスワードだけのログインは、どこで破られるのか｜試行回数の制限、2段階認証、パスキーを重ねる（連作 第2回）](https://raplsworks.com/wordpress-security-series-2-login/) (Thu Dec 17 2026 10:00 PM)
 - [App Store のサブスクリプションを、1人がまとめて最大100人分買えるようになった｜Group Purchases（グループ購入）とは](https://raplsworks.com/app-store-group-purchases/) (Wed Dec 16 2026 10:00 PM)
 - [App Replacement とは｜同じ開発者の古いアプリを、データと設定ごと新しいアプリに置き換える iOS 27.2 の仕組み](https://raplsworks.com/app-replacement-ios-27-2/) (Wed Dec 16 2026 1:43 PM)
 - [さいすけ2の代わりを探している方へ｜Tsukihi への乗り換えガイド](https://raplsworks.com/saisuke2-alternative-tsukihi/) (Tue Dec 15 2026 8:54 AM)
-- [いちばん安くて、いちばん効く対策は更新だった｜WordPressの本体・プラグイン・PHPを棚卸しする（連作 第1回）](https://raplsworks.com/wordpress-security-series-1-updates/) (Mon Dec 14 2026 10:00 PM)
-- [Apple Watch 用のブラウザ「TokiPeek」を作った。3つの開き方と、サーバーを持たないと決めた理由](https://raplsworks.com/tokipeek-design/) (Mon Dec 14 2026 3:43 AM)<!-- BLOG-POST-LIST:END -->
+- [いちばん安くて、いちばん効く対策は更新だった｜WordPressの本体・プラグイン・PHPを棚卸しする（連作 第1回）](https://raplsworks.com/wordpress-security-series-1-updates/) (Mon Dec 14 2026 10:00 PM)<!-- BLOG-POST-LIST:END -->
 <!--
 **rapls/rapls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
