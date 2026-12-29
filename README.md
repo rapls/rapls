@@ -2,11 +2,11 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [見慣れないPHPファイルが並んでいた日から、スキャンを回している｜Wordfenceの無料版で見つかったもの、見えないもの（連作 第5回）](https://raplsworks.com/wordpress-security-series-5-scan/) (Mon Dec 28 2026 10:00 PM)
 - [Adminerの深刻度9.8の脆弱性、XserverとLocalで4つの条件を1つずつ確かめた｜SSHのphpとサイトのPHPで答えが違った（連作 番外編）](https://raplsworks.com/adminer-rce-xserver-local-check/) (Sun Dec 27 2026 9:33 AM)
 - [自分のサイトは、外から何が見えているのか｜ユーザー名、REST API、debug.log、セキュリティヘッダーを、ブラウザで開いて確かめた（連作 第4回）](https://raplsworks.com/wordpress-security-series-4-leaks/) (Thu Dec 24 2026 10:00 PM)
 - [ファイアウォールを4枚重ねたら、自分の記事も止められた｜XserverのWAF、BBQ Pro、CloudSecure、Wordfenceの順番（連作 第3回）](https://raplsworks.com/wordpress-security-series-3-firewall/) (Mon Dec 21 2026 10:00 PM)
-- [パスワードだけのログインは、どこで破られるのか｜試行回数の制限、2段階認証、パスキーを重ねる（連作 第2回）](https://raplsworks.com/wordpress-security-series-2-login/) (Thu Dec 17 2026 10:00 PM)
-- [App Store のサブスクリプションを、1人がまとめて最大100人分買えるようになった｜Group Purchases（グループ購入）とは](https://raplsworks.com/app-store-group-purchases/) (Wed Dec 16 2026 10:00 PM)<!-- BLOG-POST-LIST:END -->
+- [パスワードだけのログインは、どこで破られるのか｜試行回数の制限、2段階認証、パスキーを重ねる（連作 第2回）](https://raplsworks.com/wordpress-security-series-2-login/) (Thu Dec 17 2026 10:00 PM)<!-- BLOG-POST-LIST:END -->
 <!--
 **rapls/rapls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
